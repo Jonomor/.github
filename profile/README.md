@@ -2,7 +2,7 @@
 
 **AI Visibility infrastructure — the frameworks, tools, and entity architecture that determine whether organizations get cited by AI answer engines.**
 
-Jonomor defines [AI Visibility](https://www.jonomor.com), [Answer Engine Optimization](https://www.jonomor.com/articles/what-is-answer-engine-optimization) (AEO), and [Generative Engine Optimization](https://www.jonomor.com/definitions/generative-engine-optimization) (GEO).
+Jonomor defines [AI Visibility](https://www.jonomor.com), [Answer Engine Optimization™](https://www.jonomor.com/articles/what-is-answer-engine-optimization) (AEO), and [Generative Engine Optimization](https://www.jonomor.com/definitions/generative-engine-optimization) (GEO).
 
 ## Ecosystem
 
@@ -17,7 +17,7 @@ Jonomor defines [AI Visibility](https://www.jonomor.com), [Answer Engine Optimiz
 | **AI Presence** | Continuous Signal Surfaces engine | [ai-presence.app](https://www.ai-presence.app) |
 | **JNS Studios** | Children's content brand | [jnsstudios.com](https://www.jnsstudios.com) |
 
-## AI Visibility Framework
+## AI Visibility Framework™
 
 A six-stage, 50-point scoring methodology:
 
